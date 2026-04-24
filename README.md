@@ -1,4 +1,5 @@
-# Suresh Manem | Senior Technical Leader
+# Suresh Manem
+## Senior Technical Leader
 
 Highly accomplished **Senior Technical Leader** with extensive experience driving **Quality Engineering transformation** and process optimization. I specialize in transitioning operations from large-scale workforce management to **high-impact technical architecture** focused on **Agentic AI**.
 
