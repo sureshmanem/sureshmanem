@@ -41,7 +41,8 @@ Highly accomplished **Senior Technical Leader** with extensive experience drivin
 ---
 
 ### Professional History
-* **Senior Manager** | Cognizant Technology Solutions | Nov 2009 – Present.
+* **Associate Director** | S&P Global | May 2026 - Present
+* **Senior Manager** | Cognizant Technology Solutions | Nov 2009 – May 2026.
 * **QA Engineer** | Virtusa India Private Limited | Sept 2008 – Nov 2009.
 * **Consultant** | SixSigma SoftSolutions Private Limited | Mar 2008 – Sept 2008.
 * **QA Engineer** | Datacoos Technologies Solutions | Dec 2004 – Mar 2008.
